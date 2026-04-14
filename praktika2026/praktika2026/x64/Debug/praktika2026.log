@@ -1,0 +1,49 @@
+﻿  praktika2026.cpp
+C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(54,2): error C2672: "copyNames": не найдена соответствующая перегруженная функция
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\quickSort.h(122,6):
+      может быть "void copyNames(char (*)[50],char (*)[50],int)"
+          C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(54,2):
+          "void copyNames(char (*)[50],char (*)[50],int)": не удается вывести аргумент шаблон для "Sort"
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(54,11):
+      "copyNames": объявление функции должно быть доступно, так как ни один из аргументов не зависит от параметра шаблона
+  
+C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(60,2): error C2672: "copyNames": не найдена соответствующая перегруженная функция
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\quickSort.h(122,6):
+      может быть "void copyNames(char (*)[50],char (*)[50],int)"
+          C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(60,2):
+          "void copyNames(char (*)[50],char (*)[50],int)": не удается вывести аргумент шаблон для "Sort"
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(60,11):
+      "copyNames": объявление функции должно быть доступно, так как ни один из аргументов не зависит от параметра шаблона
+  
+C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(66,2): error C2672: "copyNames": не найдена соответствующая перегруженная функция
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\quickSort.h(122,6):
+      может быть "void copyNames(char (*)[50],char (*)[50],int)"
+          C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(66,2):
+          "void copyNames(char (*)[50],char (*)[50],int)": не удается вывести аргумент шаблон для "Sort"
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(66,11):
+      "copyNames": объявление функции должно быть доступно, так как ни один из аргументов не зависит от параметра шаблона
+  
+C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(72,2): error C2672: "copyNames": не найдена соответствующая перегруженная функция
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\quickSort.h(122,6):
+      может быть "void copyNames(char (*)[50],char (*)[50],int)"
+          C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(72,2):
+          "void copyNames(char (*)[50],char (*)[50],int)": не удается вывести аргумент шаблон для "Sort"
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(72,11):
+      "copyNames": объявление функции должно быть доступно, так как ни один из аргументов не зависит от параметра шаблона
+  
+C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(73,2): error C2672: "quickSort": не найдена соответствующая перегруженная функция
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\quickSort.h(5,6):
+      может быть "void quickSort(Sort *,int,int)"
+          C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(73,2):
+          "void quickSort(Sort *,int,int)": ожидаются аргументы 3 — 2 предоставлены
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(73,11):
+      "quickSort": объявление функции должно быть доступно, так как ни один из аргументов не зависит от параметра шаблона
+  
+C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(78,2): error C2672: "copyNames": не найдена соответствующая перегруженная функция
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\quickSort.h(122,6):
+      может быть "void copyNames(char (*)[50],char (*)[50],int)"
+          C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(78,2):
+          "void copyNames(char (*)[50],char (*)[50],int)": не удается вывести аргумент шаблон для "Sort"
+      C:\Users\aemikhaylov\source\repos\praktika2026\praktika2026\praktika2026.cpp(78,11):
+      "copyNames": объявление функции должно быть доступно, так как ни один из аргументов не зависит от параметра шаблона
+  
